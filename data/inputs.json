@@ -1,0 +1,93 @@
+{
+  "classificacao_sentimento": [
+    {
+      "input": "Comprei o notebook há duas semanas. O desempenho é ótimo para estudos e jogos, mas a bateria descarrega muito rápido.",
+      "esperado": "MISTO"
+    },
+    {
+      "input": "A entrega atrasou mais de dez dias e o suporte não respondeu minhas mensagens. Experiência péssima.",
+      "esperado": "NEGATIVO"
+    },
+    {
+      "input": "Produto chegou antes do prazo e muito bem embalado. Excelente atendimento da loja.",
+      "esperado": "POSITIVO"
+    },
+    {
+      "input": "O celular possui boa câmera, porém começou a travar após a atualização do sistema.",
+      "esperado": "MISTO"
+    },
+    {
+      "input": "Gostei bastante da qualidade do produto e do cuidado na embalagem.",
+      "esperado": "POSITIVO"
+    }
+  ],
+
+  "extracao_dados": [
+    {
+      "input": "Pedido #84521 realizado por Marcos Silva em 12/03/2026. Produto: Mouse Logitech G203. Valor total: R$189,90.",
+      "esperado": {
+        "pedido": "84521",
+        "cliente": "Marcos Silva",
+        "produto": "Mouse Logitech G203",
+        "valor": "R$189,90"
+      }
+    },
+    {
+      "input": "Cliente Ana Souza relatou defeito no notebook Dell Inspiron comprado por R$4.500,00.",
+      "esperado": {
+        "cliente": "Ana Souza",
+        "produto": "notebook Dell Inspiron",
+        "valor": "R$4.500,00",
+        "problema": "defeito"
+      }
+    },
+    {
+      "input": "Pedido #77411 referente ao iPhone 15 Pro no valor de R$8.999,00 entregue com atraso.",
+      "esperado": {
+        "pedido": "77411",
+        "produto": "iPhone 15 Pro",
+        "valor": "R$8.999,00",
+        "problema": "atraso"
+      }
+    },
+    {
+      "input": "Carlos Henrique informou que o headset HyperX apresentou falha no áudio após dois dias de uso.",
+      "esperado": {
+        "cliente": "Carlos Henrique",
+        "produto": "headset HyperX",
+        "problema": "falha no áudio"
+      }
+    },
+    {
+      "input": "Fernanda Lima informou que a Smart TV LG apresentou tela preta após uma semana de uso.",
+      "esperado": {
+        "cliente": "Fernanda Lima",
+        "produto": "Smart TV LG",
+        "problema": "tela preta"
+      }
+    }
+  ],
+
+  "resumo_reclamacao": [
+    {
+      "input": "Cliente reclama que o pedido atrasou 12 dias e o suporte não resolveu o problema.",
+      "esperado": "Atraso na entrega e falha no suporte."
+    },
+    {
+      "input": "Consumidor relata que o produto chegou quebrado e não conseguiu realizar troca.",
+      "esperado": "Produto com defeito e dificuldade na troca."
+    },
+    {
+      "input": "Cliente está insatisfeito com cobranças duplicadas no cartão de crédito.",
+      "esperado": "Cobrança duplicada gerou insatisfação."
+    },
+    {
+      "input": "Usuário relata lentidão no sistema após atualização recente.",
+      "esperado": "Problemas de desempenho após atualização."
+    },
+    {
+      "input": "Entrega foi realizada corretamente, porém a embalagem chegou danificada.",
+      "esperado": "Entrega correta com embalagem danificada."
+    }
+  ]
+}
